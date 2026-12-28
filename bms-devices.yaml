@@ -1,0 +1,45 @@
+# Конфігурація однієї батареї JK BMS (підтримує вибір від 4S до 32S).
+# MAC-адреса, назва, тип АКБ, кількість комірок та протокол задаються ЛИШЕ в цьому файлі.
+#
+# Популярні пресети для bms_cells (підходить будь-яке ціле число від 4 до 32):
+#   - 12V / 4S:  bms_cells: '4'
+#   - 24V / 8S:  bms_cells: '8'
+#   - 36V / 12S: bms_cells: '12'
+#   - 48V / 16S: bms_cells: '16'
+#   - 24S:       bms_cells: '24'
+#   - 32S:       bms_cells: '32'
+#
+# Також кількість комірок (4–32) можна змінити без перепрошивки у Web UI або Home Assistant
+# («Кількість комірок (S)»). Збережене у флеші значення має пріоритет над bms_cells після першого запуску.
+#
+# Протокол bms_protocol:
+#   - JK02_32S — для нових плат JK (v11+ / v14+ / PB, до 32S)
+#   - JK02_24S — для старіших плат JK (< v11, до 24S)
+#   - JK04     — для дуже старих плат (<= v3.0)
+#
+# ------------------------------------------------------------------------------
+# Single JK BMS battery configuration (supports selectable 4S to 32S packs).
+# The MAC address, name, battery label, cell count, and protocol are set ONLY in this file.
+#
+# Common presets for bms_cells (any integer from 4 to 32 is supported):
+#   - 12V / 4S:  bms_cells: '4'
+#   - 24V / 8S:  bms_cells: '8'
+#   - 36V / 12S: bms_cells: '12'
+#   - 48V / 16S: bms_cells: '16'
+#   - 24S:       bms_cells: '24'
+#   - 32S:       bms_cells: '32'
+#
+# You can also change the cell count (4–32) at runtime without reflashing via the Web UI or Home Assistant
+# ("Кількість комірок (S)"). Once saved to flash, the UI value takes precedence over bms_cells.
+#
+# Protocol bms_protocol:
+#   - JK02_32S — for newer JK boards (v11+ / v14+ / PB, up to 32S)
+#   - JK02_24S — for older JK boards (< v11, up to 24S)
+#   - JK04     — for very old boards (<= v3.0)
+
+substitutions:
+  bms_name: "АКБ"
+  bms_type: "LiFePO4"             # підпис хімії АКБ у звітах (кількість S додається автоматично) / chemistry label in reports (S count is appended automatically)
+  bms_cells: '8'                  # початкова кількість комірок (4..32) / initial cell count (4..32)
+  bms_mac: "A4:C1:38:06:E1:9F"
+  bms_protocol: JK02_32S
