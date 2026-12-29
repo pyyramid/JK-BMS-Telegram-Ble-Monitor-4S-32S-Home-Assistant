@@ -5,6 +5,7 @@
 ---
 
 ## Українська
+<img width="422" height="521" alt="{25435AE6-8F2D-4E99-B535-E4CDCD09B5AE}" src="https://github.com/user-attachments/assets/3982c1e3-a993-4c6f-9b4a-d673abb402d5" />
 
 Проєкт на базі **ESPHome (ESP-IDF)** для моніторингу **однієї** акумуляторної батареї (**від 4S/12V до 32S**: 12V/4S, 24V/8S, 36V/12S, 48V/16S, 24S, 32S) із платою **JK BMS** через Bluetooth Low Energy (BLE). Підтримує сповіщення та звіти в **Telegram**, інтеграцію з **Home Assistant** та локальний веб-інтерфейс.
 
@@ -94,6 +95,7 @@
 ---
 
 ## English
+<img width="422" height="521" alt="{25435AE6-8F2D-4E99-B535-E4CDCD09B5AE}" src="https://github.com/user-attachments/assets/d0e18307-6ccb-4928-a967-6896447678e1" />
 
 An **ESPHome (ESP-IDF)** project for monitoring a **single** battery pack (**4S/12V up to 32S**: 12V/4S, 24V/8S, 36V/12S, 48V/16S, 24S, 32S) equipped with a **JK BMS** board over Bluetooth Low Energy (BLE). Supports **Telegram** alerts and reports, **Home Assistant** integration, and a local web interface.
 
